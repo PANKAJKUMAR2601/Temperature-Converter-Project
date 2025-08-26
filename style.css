@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e0f7fa;
+}
+
+form {
+  background: #a2d2ff;
+  text-align: center;
+  max-width: 350px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+}
+
+h1 {
+  color: blue;
+}
+
+#tempInput {
+  width: 150px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+button {
+  margin-top: 15px;
+  background: blue;
+  color: white;
+  font-size: 1.2rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: darkblue;
+}
+
+#result {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 15px;
+}
